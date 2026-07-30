@@ -1,0 +1,22 @@
+body{
+    background: rgb(78, 58, 58);
+    font: normal 15pt arial; 
+}
+
+header{
+    text-align: center;
+}
+
+section{
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 10px 10px 15px black;
+}
+
+footer{
+    text-align: center;
+    font-style: italic;
+}
